@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M3 1.5H9.5L13 5V14.5H3V1.5Z" fill="#E05A47"/>
+  <path d="M9.5 1.5V5H13L9.5 1.5Z" fill="#F6B2A8"/>
+  <rect x="4.3" y="8.2" width="7.4" height="4.2" rx="0.8" fill="#FFFFFF"/>
+  <path d="M5.4 11.3V9.2H6.3C6.8 9.2 7.1 9.5 7.1 9.9C7.1 10.3 6.8 10.6 6.3 10.6H5.8V11.3H5.4ZM7.7 11.3V9.2H8.5C9.2 9.2 9.6 9.6 9.6 10.25C9.6 10.9 9.2 11.3 8.5 11.3H7.7ZM10.2 11.3V9.2H11.4V9.6H10.6V10.1H11.3V10.5H10.6V11.3H10.2Z" fill="#C93B3B"/>
+</svg>
