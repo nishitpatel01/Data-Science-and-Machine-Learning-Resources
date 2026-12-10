@@ -248,6 +248,7 @@ Curated list of Data Science, Machine Learning, Generative AI, and Interview Pre
 - <img src="img/icons/github.svg" width="15" height="15" alt="GitHub" title="GitHub Repository" /> [Microservices Demo](https://github.com/googlecloudplatform/microservices-demo)
 - <img src="img/icons/reference.svg" width="15" height="15" alt="Tool / Docs" title="Tool / Cheatsheet / Docs" /> [Protocol Explorer](https://protocol-explorer-alpha.vercel.app/)
 - <img src="img/icons/course.svg" width="15" height="15" alt="Course" title="Course / Codelab" /> [Designed to Scale](https://designed-to-scale.vercel.app/#/)
+- <img src="img/icons/course.svg" width="15" height="15" alt="Course" title="Course / Codelab" /> [System Design Interactive](https://learnsystem.design/)
 
 ---
 
